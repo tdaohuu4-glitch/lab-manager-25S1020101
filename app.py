@@ -6,7 +6,6 @@ thiet_bi = [
 ]
 
 def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
-    def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
     """Mượn thiết bị.
 
     Trả về True nếu mượn thành công.
